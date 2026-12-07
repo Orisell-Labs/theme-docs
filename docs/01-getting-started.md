@@ -48,9 +48,9 @@ Pick the path that suits you.
 
 ## Things worth knowing on day one
 
-- Tags look like `{! this !}`, not `{{ this }}` or `{% this %}`.
+- Templates are written in Orilet, the Orisell template language. Orilet tags look like `{! this !}`, not `{{ this }}` or `{% this %}`.
 - Everything you print is HTML-escaped automatically.
 - A section with a mistake is hidden from visitors and shows a red error box in the builder, so look at your theme in the builder while you work.
-- Theme code cannot run on the server beyond the template language: no database queries, no network requests, no custom filters.
+- Theme code cannot run on the server beyond what Orilet allows: no database queries, no network requests, no custom filters.
 
 Next: [Folder structure](02-folder-structure.md)

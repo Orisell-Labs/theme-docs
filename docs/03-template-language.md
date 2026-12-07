@@ -1,10 +1,10 @@
-# 3. Template language
+# 3. Orilet, the Orisell template language
 
 [Index](../README.md) · Previous: [Folder structure](02-folder-structure.md) · Next: [Filters](04-filters.md)
 
-Orisell has its own template language. It is small on purpose, and safe: templates can read the data they are given and print HTML, and nothing else.
+Orilet is small on purpose, and safe: templates can read the data they are given and print HTML, and nothing else.
 
-Everything between `{!` and `!}` is a tag. Everything else is copied to the page as it is.
+Everything between `{!` and `!}` is an Orilet tag. Everything else is copied to the page as it is.
 
 ## Printing values
 

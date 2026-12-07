@@ -34,8 +34,8 @@ Often a comparison after a filter. Put brackets around the filtered part.
 {! if product.title | upcase == "SHIRT" !}x{! end !}
 ```
 
-**Another template language**
-`{{ title }}` and `{% if %}` are not tags here and are printed as plain text. Use `{! title !}` and `{! if ... !}`. Write `elif`, `end`, and `render` (not `include`).
+**Tags from another template language**
+`{{ title }}` and `{% if %}` are not tags in Orilet, the Orisell template language, and are printed as plain text. Use `{! title !}` and `{! if ... !}`. Write `elif`, `end`, and `render` (not `include`).
 
 **`safe can only be used on literal text`**
 Use `richtext` for formatted text from data.

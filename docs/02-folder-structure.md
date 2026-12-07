@@ -1,6 +1,6 @@
 # 2. Folder structure and file kinds
 
-[Index](../README.md) · Previous: [Getting started](01-getting-started.md) · Next: [Template language](03-template-language.md)
+[Index](../README.md) · Previous: [Getting started](01-getting-started.md) · Next: [Orilet](03-template-language.md)
 
 ```text
 my-theme/
@@ -158,4 +158,4 @@ Same format as a template. `groups/header.json` is drawn by `{! group "header" !
 
 See [Assets and translations](08-assets-and-translations.md).
 
-Next: [Template language](03-template-language.md)
+Next: [Orilet](03-template-language.md)

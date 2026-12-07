@@ -1,6 +1,6 @@
 # 4. Filters
 
-[Index](../README.md) · Previous: [Template language](03-template-language.md) · Next: [Objects](05-objects.md)
+[Index](../README.md) · Previous: [Orilet](03-template-language.md) · Next: [Objects](05-objects.md)
 
 A filter changes a value: `{! value | name !}` or `{! value | name(argument) !}`. Filters can be chained from left to right. Themes cannot add their own filters.
 
