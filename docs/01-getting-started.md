@@ -4,7 +4,7 @@
 
 ## What you need
 
-- An Orisell account. Orisell is open by invitation for now: write to [hello@orisell.com](mailto:hello@orisell.com) for an access code.
+- An Orisell account.
 - A text editor and a way to make a ZIP file. Or nothing at all: there is a code editor in the browser.
 - Basic HTML and CSS. A little JavaScript if you want behaviour.
 

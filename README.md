@@ -4,8 +4,6 @@ Everything you need to build a storefront theme for [Orisell](https://orisell.co
 
 An Orisell theme is a folder of ordinary files: HTML templates written in Orisell's own small template language, JSON that says which sections appear on which page, plus CSS, JavaScript, images and translations. Merchants then arrange and style it in the visual builder, directly on their storefront.
 
-> **Access is by invitation for now.** To create an Orisell account you need an access code. Write to [hello@orisell.com](mailto:hello@orisell.com) and tell us you want to build themes.
-
 ## How the pieces fit
 
 ```mermaid
