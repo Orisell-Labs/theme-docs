@@ -2,7 +2,7 @@
 
 [Index](../README.md) · Previous: [Folder structure](02-folder-structure.md) · Next: [Filters](04-filters.md)
 
-Orilet is small on purpose, and safe: templates can read the data they are given and print HTML, and nothing else.
+The name Orilet is short for Orisell Language for Expressive Templates. The language is small on purpose, and safe: templates can read the data they are given and print HTML, and nothing else.
 
 Everything between `{!` and `!}` is an Orilet tag. Everything else is copied to the page as it is.
 

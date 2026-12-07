@@ -2,7 +2,7 @@
 
 Everything you need to build a storefront theme for [Orisell](https://orisell.com), from your first change to a theme that is live on a store.
 
-An Orisell theme is a folder of ordinary files: HTML templates, JSON that says which sections appear on which page, plus CSS, JavaScript, images and translations. The templates are written in Orilet, the Orisell template language. Merchants then arrange and style it in the visual builder, directly on their storefront.
+An Orisell theme is a folder of ordinary files: HTML templates, JSON that says which sections appear on which page, plus CSS, JavaScript, images and translations. The templates are written in Orilet (Orisell Language for Expressive Templates), the Orisell template language. Merchants then arrange and style it in the visual builder, directly on their storefront.
 
 ## How the pieces fit
 
