@@ -2,7 +2,7 @@
 
 [Index](../README.md) · Previous: [Tutorial](14-tutorial.md)
 
-Template errors come with a file, line and column, for example `sections/hero.html:12:7: ...`.
+Template errors come with a file, line and column, for example `sections/hero.ori:12:7: ...`.
 
 ## Template errors
 
@@ -64,6 +64,9 @@ Too much work for one page. Add `| limit(...)` to loops and avoid loops inside l
 **A translation key shows on the page**
 The key is not in the locale file, or the JSON is nested differently from the key.
 
+**I changed a `.html` template and nothing happens**
+The same template also exists as a `.ori` file, and that one is used. Theme check shows TC016. Make your change in the `.ori` file and delete the `.html` one.
+
 ## Browser problems
 
 **My script does not run**
@@ -91,7 +94,7 @@ Wait up to five minutes or reload without the cache. In the code editor, check y
 
 ## Known rough edges
 
-The theme loader accepts two things that theme check currently reports as errors: `richtext_css` in `theme.json`, and a `layout` field in a template file. Because **Apply** in the code editor refuses a theme with check errors, leave both out and use `layouts/base.html` for every page.
+The theme loader accepts two things that theme check currently reports as errors: `richtext_css` in `theme.json`, and a `layout` field in a template file. Because **Apply** in the code editor refuses a theme with check errors, leave both out and use `layouts/base.ori` for every page.
 
 ## Still stuck?
 

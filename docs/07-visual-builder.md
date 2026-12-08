@@ -8,9 +8,9 @@ Merchants edit a theme directly on their storefront. The builder knows nothing a
 
 | In your theme | In the builder |
 |---|---|
-| `sections/*.html` schema `name`, `category` | The "add section" list |
+| `sections/*.ori` schema `name`, `category` | The "add section" list |
 | `presets` | Ready-made choices when adding a section or block |
-| `blocks/*.html` schema `name`, `icon`, `category` | The block picker |
+| `blocks/*.ori` schema `name`, `icon`, `category` | The block picker |
 | `accepts`, `max_blocks`, `limits` | What can be placed where, and how often |
 | `settings` with `label` and `info` | The settings panel of the selected element |
 | `theme.json` `settings` and `group` | The theme settings panel |

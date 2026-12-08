@@ -32,9 +32,10 @@ There is no downloadable command line version today.
 | TC010 | warning | Such loops nested inside each other |
 | TC011 | error | `render` of a snippet that does not exist |
 | TC012 | error | A page file in `templates/` or `groups/` is not valid |
-| TC013 | error | `layouts/base.html` is missing |
+| TC013 | error | `layouts/base.ori` is missing |
 | TC014 | error | `theme.json` is missing or invalid |
 | TC015 | info | A snippet that is never used |
+| TC016 | warning | A template exists as both `.ori` and `.html`; only the `.ori` file is used |
 | TC020 | error | An `<img>` without `alt` |
 | TC021 | warning | Heading levels that skip, such as h2 to h4 |
 | TC022 | error | Poor colour contrast in theme defaults (error below 3:1, warning below 4.5:1) |

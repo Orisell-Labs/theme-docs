@@ -34,7 +34,7 @@ Pick the path that suits you.
 
 1. In the developer portal, open **Themes**.
 2. Under **Add a theme**, choose your sandbox store, type a name and click **Start from the starter**. The code editor opens.
-3. Open `sections/page-message.html`, or any file you like, and change some text.
+3. Open `sections/page-message.ori`, or any file you like, and change some text.
 4. Press Ctrl+S (**Save draft**), then **Apply to sandbox**.
 5. Click **Preview**.
 
@@ -46,9 +46,23 @@ Pick the path that suits you.
 4. In the developer portal under **Themes**, click **Import a package**. In a store's admin, use **Themes**, then **Add theme**, then **Import a theme**.
 5. Preview it. Nothing is live until you [make it live](12-preview-publish-versions.md).
 
+## Editor setup
+
+The code editor in the browser already knows Orilet. On your computer any text editor works: Orilet is HTML with `{! ... !}` tags, so tell the editor to treat `.ori` files as HTML. In VS Code, add this to your `settings.json`:
+
+```jsonc
+{
+  "files.associations": { "*.ori": "html" }
+}
+```
+
+If your editor reformats files when you save, check that it leaves the `{! ... !}` tags as you wrote them.
+
+**VS Code extension.** The Orilet extension has been uploaded to the Visual Studio Marketplace ([listing](https://marketplace.visualstudio.com/items?itemName=orisell.orilet), publisher `orisell`, id `orisell.orilet`). Search for `orisell.orilet` in the Extensions view. With the extension you do not need the setting above (remove it, because it takes priority over the extension). If the search does not find it yet, the Marketplace is still checking it and the setting is all you need.
+
 ## Things worth knowing on day one
 
-- Templates are written in Orilet, the Orisell template language. Orilet tags look like `{! this !}`, not `{{ this }}` or `{% this %}`.
+- Templates are written in Orilet, the Orisell template language, in `.ori` files. Orilet tags look like `{! this !}`, not `{{ this }}` or `{% this %}`.
 - Everything you print is HTML-escaped automatically.
 - A section with a mistake is hidden from visitors and shows a red error box in the builder, so look at your theme in the builder while you work.
 - Theme code cannot run on the server beyond what Orilet allows: no database queries, no network requests, no custom filters.

@@ -8,7 +8,7 @@ Time needed: about 15 minutes. Start from a copy of [starter-theme](https://gith
 
 ## Step 1: the section
 
-Create `theme/sections/highlights.html`:
+Create `theme/sections/highlights.ori`:
 
 ```html
 {! schema !}

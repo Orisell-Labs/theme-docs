@@ -6,7 +6,7 @@
 my-theme/
   theme.json          required: name, version and theme-wide settings
   layouts/
-    base.html         required: the HTML shell of every page
+    base.ori          required: the HTML shell of every page
   templates/          one JSON file per page: which sections, in which order
     home.json
     product.json
@@ -21,9 +21,17 @@ my-theme/
     en.json
 ```
 
-Only `theme.json` and `layouts/base.html` are required.
+Only `theme.json` and `layouts/base.ori` are required.
 
-**Names.** Files in `layouts`, `sections`, `blocks` and `snippets` may use `a-z`, `0-9`, `-` and `_` only, and must start with a letter or digit. At most 64 characters. The file name without `.html` is the name you use elsewhere.
+**Names.** Files in `layouts`, `sections`, `blocks` and `snippets` may use `a-z`, `0-9`, `-` and `_` only, and must start with a letter or digit. At most 64 characters. The file name without `.ori` is the name you use elsewhere.
+
+## Template files
+
+Layouts, sections, blocks and snippets are Orilet files and end in `.ori`.
+
+Themes with `.html` templates, the earlier name of the same files, keep working: there is nothing you have to change. If one template exists under both names, such as `sections/hero.ori` and `sections/hero.html`, the `.ori` file is used, the `.html` file is ignored and [theme check](10-theme-check.md) warns (TC016). Renaming a template is changing its extension only, because other files refer to it by name (`{! render "price" !}`, `"type": "hero"`), not by file name.
+
+Template files are never sent to visitors as files.
 
 **JSON is strict** in `theme.json`, in schemas and in page files: a field the platform does not know is an error. JSON has no comments.
 
@@ -56,7 +64,7 @@ Only `theme.json` and `layouts/base.html` are required.
 
 Some setting ids have a special meaning: `icon_library` chooses which icon set the `icon` filter draws, and `site_title` and `title_separator` are used by the platform to write the page `<title>`.
 
-## layouts/base.html
+## layouts/base.ori
 
 The shell every page renders inside. This is a complete, working minimal layout:
 
@@ -150,9 +158,9 @@ Same format as a template. `groups/header.json` is drawn by `{! group "header" !
 
 ## sections, blocks, snippets
 
-- `sections/<name>.html`: a piece of a page. It has a `{! schema !}` block that describes its settings. See [Sections, blocks and settings](06-sections-blocks-settings.md).
-- `blocks/<name>.html`: a reusable element (heading, button, image) that can be placed in sections that accept it. A schema with a `name` is required.
-- `snippets/<name>.html`: a fragment you include with `{! render "name" !}`.
+- `sections/<name>.ori`: a piece of a page. It has a `{! schema !}` block that describes its settings. See [Sections, blocks and settings](06-sections-blocks-settings.md).
+- `blocks/<name>.ori`: a reusable element (heading, button, image) that can be placed in sections that accept it. A schema with a `name` is required.
+- `snippets/<name>.ori`: a fragment you include with `{! render "name" !}`.
 
 ## assets and locales
 

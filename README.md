@@ -1,8 +1,10 @@
 # Orisell theme development
 
+**Orilet: Orisell Language for Expressive Templates**
+
 Everything you need to build a storefront theme for [Orisell](https://orisell.com), from your first change to a theme that is live on a store.
 
-An Orisell theme is a folder of ordinary files: HTML templates, JSON that says which sections appear on which page, plus CSS, JavaScript, images and translations. The templates are written in Orilet (Orisell Language for Expressive Templates), the Orisell template language. Merchants then arrange and style it in the visual builder, directly on their storefront.
+An Orisell theme is a folder of ordinary files: templates, JSON that says which sections appear on which page, plus CSS, JavaScript, images and translations. The templates are written in Orilet, the Orisell template language: HTML with `{! ... !}` tags, in files that end in `.ori`. Merchants then arrange and style it in the visual builder, directly on their storefront.
 
 ## How the pieces fit
 
@@ -42,6 +44,10 @@ Two things are kept apart, and knowing which is which will save you trouble:
 | 13 | [Security rules](docs/13-security.md) | What theme code can and cannot do |
 | 14 | [Tutorial: build a section](docs/14-tutorial.md) | A complete worked example |
 | 15 | [Troubleshooting](docs/15-troubleshooting.md) | Error messages and what to do |
+
+## Editor setup
+
+Set your editor to treat `.ori` files as HTML: see [Editor setup](docs/01-getting-started.md#editor-setup). A VS Code extension for Orilet (`orisell.orilet`) has been uploaded to the Visual Studio Marketplace: see [Editor setup](docs/01-getting-started.md#editor-setup).
 
 ## Start from the starter
 

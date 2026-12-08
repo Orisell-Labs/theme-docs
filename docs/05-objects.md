@@ -99,7 +99,7 @@ A section that is placed on a page without its data (a product section on the ho
 
 The automatic collections (`all`, `new-arrivals`, `sale`) carry fewer properties, so check before you use `image` or the SEO fields.
 
-Visitors sort with `?sort=` (`manual`, `best_selling`, `price_asc`, `price_desc`, `title_asc`, `title_desc`, `newest`, `oldest`) and filter with `?avail=in` or `out`, `?min=`, `?max=` and `?brand=`. A plain `GET` form is enough: see `sections/collection-products.html` in the starter.
+Visitors sort with `?sort=` (`manual`, `best_selling`, `price_asc`, `price_desc`, `title_asc`, `title_desc`, `newest`, `oldest`) and filter with `?avail=in` or `out`, `?min=`, `?max=` and `?brand=`. A plain `GET` form is enough: see `sections/collection-products.ori` in the starter.
 
 ## cart
 
@@ -146,7 +146,7 @@ Collections, blogs and order history only move forwards: use `has_next` and `nex
 
 ## checkout, confirmation, tracking
 
-These are larger. The starter's `sections/checkout.html`, `sections/thank-you.html` and `sections/order-track.html` are the working reference, and the safest way to restyle checkout is to start from them.
+These are larger. The starter's `sections/checkout.ori`, `sections/thank-you.ori` and `sections/order-track.ori` are the working reference, and the safest way to restyle checkout is to start from them.
 
 | Object | Main properties |
 |---|---|

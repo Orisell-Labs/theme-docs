@@ -55,11 +55,11 @@ A theme that uses the shared library files is **read-only**. Click **Make an edi
 
 | | |
 |---|---|
-| File types you can edit | `.html`, `.json`, `.css`, `.js`, `.svg`, `.txt`, `.md` |
+| File types you can edit | `.ori`, `.html`, `.json`, `.css`, `.js`, `.svg`, `.txt`, `.md` |
 | Folders | `layouts`, `sections`, `blocks`, `snippets`, `templates`, `groups`, `assets`, `locales`, plus `theme.json` |
 | Largest file | 512 KB |
 | Changed files in one draft | 200 |
-| Cannot be deleted | `theme.json`, `layouts/base.html` |
+| Cannot be deleted | `theme.json`, and the base layout (`layouts/base.ori`, or `layouts/base.html`) when the theme has only one |
 | Images and fonts | Not editable here: add them by importing a package |
 
 Next: [Theme check](10-theme-check.md)

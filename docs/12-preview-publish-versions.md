@@ -46,7 +46,7 @@ To go back: **Themes**, the theme's menu, **Version history and revert**, then *
 
 | In a version | Not in a version |
 |---|---|
-| Which sections and blocks are on each page | Templates (`.html`) |
+| Which sections and blocks are on each page | Templates (`.ori`) |
 | Section, block and theme settings | CSS, JavaScript, images |
 | Styles set in the builder | Translations and schemas |
 

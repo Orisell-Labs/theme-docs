@@ -7,7 +7,7 @@ flowchart TD
   P["Page (templates/home.json)"] --> S1["Section"]
   P --> S2["Section"]
   S1 --> OB["Own blocks<br/>declared in the section's schema"]
-  S2 --> LB["Library blocks<br/>blocks/*.html"]
+  S2 --> LB["Library blocks<br/>blocks/*.ori"]
   LB --> C["Container block"]
   C --> N["More library blocks, up to 8 levels"]
 ```

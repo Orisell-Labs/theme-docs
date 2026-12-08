@@ -42,9 +42,9 @@ cd theme && zip -r ../my-theme.zip . -x '.*' '*/.*'
 
 **At the top of the theme:** `theme.json`, `layouts`, `sections`, `blocks`, `snippets`, `templates`, `groups`, `assets`, `locales`, and, in packages exported by Orisell, `customization` and `manifest.json`. Anything else is refused, not ignored. Apart from `theme.json` and `manifest.json`, every file must be inside a folder.
 
-**File types:** `.html` `.json` `.css` `.js` `.svg` `.png` `.jpg` `.jpeg` `.webp` `.gif` `.ico` `.woff` `.woff2` `.txt` `.md`
+**File types:** `.ori` `.html` `.json` `.css` `.js` `.svg` `.png` `.jpg` `.jpeg` `.webp` `.gif` `.ico` `.woff` `.woff2` `.txt` `.md`
 
-Videos, archives and programs are not allowed. Hidden files such as `.gitignore` are refused too. The clutter that macOS and Windows add (`__MACOSX`, `.DS_Store`, `Thumbs.db`) is dropped quietly.
+Templates are `.ori` files. Packages with `.html` templates are accepted too. Videos, archives and programs are not allowed. Hidden files such as `.gitignore` are refused too. The clutter that macOS and Windows add (`__MACOSX`, `.DS_Store`, `Thumbs.db`) is dropped quietly.
 
 **File names:** no `..`, no leading `/`, no backslashes or `:`, no part ending in a dot or space, no reserved Windows device names (such as `con` or `nul`), and no two names that differ only in capital letters. Links and special files are refused.
 
@@ -55,7 +55,7 @@ Videos, archives and programs are not allowed. Hidden files such as `.gitignore`
 | The ZIP file | 16 MB |
 | Unpacked theme | 32 MB |
 | Files | 1000 |
-| One template (`.html`) | 512 KB |
+| One template (`.ori`) | 512 KB |
 | One JSON file | 1 MB |
 | Compression | A ZIP that unpacks to more than 100 times its size is refused |
 
