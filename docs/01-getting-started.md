@@ -5,10 +5,10 @@
 ## What you need
 
 - An Orisell account.
-- A text editor and a way to make a ZIP file. Or nothing at all: there is a code editor in the browser.
+- A text editor, plus either a way to make a ZIP file or the [command line tool](https://github.com/Orisell-Labs/cli) (needs [Node.js](https://nodejs.org) 22 or newer). Or nothing at all: there is a code editor in the browser.
 - Basic HTML and CSS. A little JavaScript if you want behaviour.
 
-There is no command line tool and no local preview server today. You preview a theme on an Orisell store: a **sandbox store** (a free test store for developers) or a store of your own.
+There is no local preview server: pages are always drawn by Orisell. You preview a theme on an Orisell store, which is a **sandbox store** (a free test store for developers) or a store of your own. The command line tool works with sandbox stores only.
 
 ## Set up a test store
 
@@ -46,6 +46,22 @@ Pick the path that suits you.
 4. In the developer portal under **Themes**, click **Import a package**. In a store's admin, use **Themes**, then **Add theme**, then **Import a theme**.
 5. Preview it. Nothing is live until you [make it live](12-preview-publish-versions.md).
 
+### Path C: with the command line
+
+Edit on your computer and see every save on a sandbox store, without making ZIP files.
+
+```bash
+npm install -g @orisell/cli
+orisell login
+orisell theme init my-theme
+cd my-theme
+orisell theme dev --store your-test-store
+```
+
+`orisell login` shows a short code to approve in the browser. `orisell theme dev` uploads the theme to a development theme that only you can see, opens the preview and reloads it after each save. Visitors and the active theme are not affected.
+
+The tool has these commands: `login`, `logout`, `whoami`, `store list`, `theme init` and `theme dev`. Details are in the [command line tool's page](https://github.com/Orisell-Labs/cli).
+
 ## Editor setup
 
 The code editor in the browser already knows Orilet. On your computer any text editor works: Orilet is HTML with `{! ... !}` tags, so tell the editor to treat `.ori` files as HTML. In VS Code, add this to your `settings.json`:
@@ -58,7 +74,7 @@ The code editor in the browser already knows Orilet. On your computer any text e
 
 If your editor reformats files when you save, check that it leaves the `{! ... !}` tags as you wrote them.
 
-**VS Code extension.** The Orilet extension has been uploaded to the Visual Studio Marketplace ([listing](https://marketplace.visualstudio.com/items?itemName=orisell.orilet), publisher `orisell`, id `orisell.orilet`). Search for `orisell.orilet` in the Extensions view. With the extension you do not need the setting above (remove it, because it takes priority over the extension). If the search does not find it yet, the Marketplace is still checking it and the setting is all you need.
+**VS Code extension.** The Orilet extension is on the Visual Studio Marketplace ([listing](https://marketplace.visualstudio.com/items?itemName=orisell.orilet), publisher `orisell`, id `orisell.orilet`). Search for `orisell.orilet` in the Extensions view. With the extension you do not need the setting above (remove it, because it takes priority over the extension).
 
 ## Things worth knowing on day one
 

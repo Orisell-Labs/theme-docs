@@ -11,6 +11,7 @@ An Orisell theme is a folder of ordinary files: templates, JSON that says which 
 ```mermaid
 flowchart LR
   A["Your theme folder<br/>templates, JSON, assets"] -->|ZIP and import| B["Theme library<br/>of a store"]
+  A -->|orisell theme dev| E2["Development theme<br/>on a sandbox store, only you"]
   A2["Code editor<br/>in the browser"] -->|Apply| B
   B --> C["Visual builder<br/>sections, blocks, style"]
   C -->|saved as| D["Draft"]
@@ -47,7 +48,11 @@ Two things are kept apart, and knowing which is which will save you trouble:
 
 ## Editor setup
 
-Set your editor to treat `.ori` files as HTML: see [Editor setup](docs/01-getting-started.md#editor-setup). A VS Code extension for Orilet (`orisell.orilet`) has been uploaded to the Visual Studio Marketplace: see [Editor setup](docs/01-getting-started.md#editor-setup).
+Set your editor to treat `.ori` files as HTML: see [Editor setup](docs/01-getting-started.md#editor-setup). The VS Code extension for Orilet (`orisell.orilet`) is on the Visual Studio Marketplace.
+
+## Command line tool
+
+[`@orisell/cli`](https://github.com/Orisell-Labs/cli) shows your saves on a sandbox store without ZIP files: see [Path C](docs/01-getting-started.md#path-c-with-the-command-line).
 
 ## Start from the starter
 

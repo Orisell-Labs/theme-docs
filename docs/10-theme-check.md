@@ -10,11 +10,12 @@ Theme check is the platform's linter. It reads your files and reports **errors**
 |---|---|
 | In the code editor | Problems are listed while you work |
 | On **Apply** | Errors stop the apply. Warnings do not |
+| While `orisell theme dev` runs | Findings are shown in the terminal. A theme that cannot load keeps the last preview that worked |
 | When you create a version of a marketplace listing in the developer portal | The result is part of the submission checklist |
 
 **Importing a ZIP does not run theme check.** The import makes sure the theme loads: templates compile, schemas and defaults are valid, and pages only use sections and blocks that exist. To see theme check results for an imported theme, open it in the code editor.
 
-There is no downloadable command line version today.
+There is no separate check command and theme check cannot be run offline. With the [command line tool](https://github.com/Orisell-Labs/cli), `orisell theme dev` shows what the server finds while you work.
 
 ## Rules
 
